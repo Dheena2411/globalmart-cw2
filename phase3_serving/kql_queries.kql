@@ -1,0 +1,31 @@
+// Task 3.2: run each block on its own (click inside it, then Run).
+// Table: Products = 9,000 cleaned Kaggle records from the Silver layer.
+
+// Check: imported record count
+Products
+| count
+
+// Query 1 (Aggregation): price and satisfaction by category
+// Price is in the dataset's own currency unit. Satisfaction is a score from 1 to 5.
+Products
+| where primary_metric > 0
+| summarize records = count(),
+            p95_price = percentile(primary_metric, 95),
+            mean_satisfaction = avg(secondary_metric)
+          by category
+| project category, records, p95_price = round(p95_price, 2), mean_satisfaction = round(mean_satisfaction, 3)
+| order by p95_price desc
+
+// Query 2 (Search): whole words in the generated summary text
+// summary_context was generated from the native fields. It is not a customer review.
+Products
+| where summary_context has_any ("Samsung", "Laptops")
+| summarize matches = count() by category, ProductBrand
+| order by matches desc
+
+// Query 3 (Time series): records per day and category
+// event_timestamp is simulated (seed 42). The Kaggle dataset has no dates.
+Products
+| summarize records = count() by bin(event_timestamp, 1d), category
+| order by event_timestamp asc
+| render timechart

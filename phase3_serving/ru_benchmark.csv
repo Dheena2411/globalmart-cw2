@@ -1,0 +1,4 @@
+read,documents,median_request_units,median_ms
+a) point read,1,1.0,186
+b) single-partition query,1,2.82,179
+c) cross-partition query,404,12.19,191
