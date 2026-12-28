@@ -1,0 +1,13 @@
+# Settings for the Python lint check in .github/workflows/evaluate.yml
+target-version = "py312"
+
+# Databricks creates these names for every notebook, so they are not mistakes
+builtins = ["spark", "sc", "dbutils", "display"]
+
+[lint]
+# E4 = imports, E7 = risky statements, E9 = syntax errors, F = unused or undefined names
+select = ["E4", "E7", "E9", "F"]
+
+[lint.per-file-ignores]
+# Notebooks import inside later cells, so imports are not always at the top
+"phase1_lakehouse/*" = ["E402"]
