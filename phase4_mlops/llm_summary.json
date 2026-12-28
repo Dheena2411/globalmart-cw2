@@ -1,0 +1,78 @@
+{
+  "model": "gpt-4.1-mini",
+  "record_ids": [
+    "ODD-5875",
+    "ODD-5893",
+    "ODD-5913",
+    "ODD-5929",
+    "ODD-5930",
+    "ODD-5945",
+    "ODD-5966",
+    "ODD-6011",
+    "ODD-6016",
+    "ODD-6019"
+  ],
+  "facts": {
+    "selected_product_id": "5875",
+    "category": "Smart Watches",
+    "brand": "Samsung",
+    "record_count": 10,
+    "average_price": 1798.51,
+    "lowest_price": 551.49,
+    "highest_price": 2782.65,
+    "average_satisfaction": 2.6,
+    "purchase_intent_count": 4,
+    "purchase_intent_percent": 40.0
+  },
+  "summary": {
+    "key_findings": [
+      "The average satisfaction score for Samsung Smart Watches is 2.6, indicating moderate customer satisfaction.",
+      "There is a wide price range for Samsung Smart Watches, from 551.49 to 2782.65.",
+      "Only 40% of customers have shown purchase intent within this sample.",
+      "High prices do not consistently correlate with high satisfaction scores as low satisfaction scores are present at both high and mid price points."
+    ],
+    "evidence_fields": [
+      {
+        "field": "selected_product_id",
+        "value": "5875"
+      },
+      {
+        "field": "category",
+        "value": "Smart Watches"
+      },
+      {
+        "field": "brand",
+        "value": "Samsung"
+      },
+      {
+        "field": "record_count",
+        "value": "10"
+      },
+      {
+        "field": "average_price",
+        "value": "1798.51"
+      },
+      {
+        "field": "lowest_price",
+        "value": "551.49"
+      },
+      {
+        "field": "highest_price",
+        "value": "2782.65"
+      },
+      {
+        "field": "average_satisfaction",
+        "value": "2.6"
+      },
+      {
+        "field": "purchase_intent_count",
+        "value": "4"
+      },
+      {
+        "field": "purchase_intent_percent",
+        "value": "40.0"
+      }
+    ],
+    "recommended_action": "Investigate factors affecting customer satisfaction across price points and focus on improving product value perception to increase purchase intent."
+  }
+}
