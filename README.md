@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| **Student ID** | [W2120537] |
-| **Last digit (D0)** | [7] |
+| **Student ID** | W2120537 |
+| **Last digit (D0)** | 7 |
 | **Track** | ODD: Consumer Electronics Sales |
-| **Video demo** | [To be added] |
+| **Video demo** | To be added |
 
 ## 1. Dataset
 
@@ -17,7 +17,7 @@
 | **Link** | https://www.kaggle.com/datasets/rabieelkharoua/consumer-electronics-sales-dataset |
 | **Publisher** | rabieelkharoua (Rabie El Kharoua) |
 | **Licence** | CC BY 4.0 (Attribution 4.0 International) |
-| **Date accessed** | [25/12/2026] |
+| **Date accessed** | 25/12/2026 |
 | **File** | `consumer_electronics_sales_data.csv` (478,367 bytes) |
 | **Size** | 9,000 rows, 9 columns, 9,000 unique products |
 | **Target** | `PurchaseIntent`: 5,098 yes (56.6%), 3,902 no (43.4%) |
