@@ -7,5 +7,5 @@
 - `content_safety_results.json`: the saved allowed/blocked results
 - `test_phase4.py`: unit tests, run by `.github/workflows/evaluate.yml`
 
-AutoML best model: VotingEnsemble (AUC weighted 0.966, F1 weighted 0.963).
+AutoML best model: VotingEnsemble. Test set: AUC weighted 0.949, F1 weighted 0.945. Validation: AUC 0.966, F1 0.963.
 Keys are read from environment variables and are never stored in the code.
