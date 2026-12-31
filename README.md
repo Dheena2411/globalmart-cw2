@@ -7,7 +7,7 @@
 | **Student ID** | W2120537 |
 | **Last digit (D0)** | 7 |
 | **Track** | ODD: Consumer Electronics Sales |
-| **Video demo** | To be added |
+| **Video demo** | https://youtu.be/NdFi5aaqr40 |
 
 ## 1. Dataset
 
